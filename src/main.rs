@@ -11,8 +11,10 @@ use walkdir::WalkDir;
 const DEFAULT_EXCLUDED_DIRS: &[&str] = &[
     "$Recycle.Bin",
     ".VirtualBox",
+    ".android",
     ".cache",
     ".cargo",
+    ".config",
     ".copilot",
     ".git",
     ".github",
